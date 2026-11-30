@@ -1,0 +1,189 @@
+{
+ "slug": "u-carbon-forge-the-monday-morning-commit-message-e1c0ff59",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 4,
+ "total_tokens": 7183,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A explicitly sets up the Monday morning context ('08:47 this morning' after a Friday mistake)."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B delivers a slightly sharper punchline with the 'welcome back' reversal."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A is painfully plausible self-sabotage that reads like a genuine Monday morning engineer post-mortem confession."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries deliver their joke concisely in a single line without wasted words."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A feels like a fresh, specific psychological blunder rather than a standard backup joke."
+       }
+      ],
+      "reason": "Entry A wins because its premise is painfully plausible, capturing the exact psychological blunder of a panicked engineer on Monday morning. Entry B has a funny punchline, but its scenario is less believable as a real commit message.",
+      "tokens": 1875
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B explicitly sets up the Friday-to-Monday-morning timeline required by the prompt."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B lands a funnier psychological reversal about self-sabotage backfiring."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Deleting 'prod-old' during morning cleanup is painfully realistic developer behavior."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries deliver their joke concisely in one sentence."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "The 'scare myself into being careful' premise feels fresh and highly relatable."
+       }
+      ],
+      "reason": "Entry B explicitly sets up the Monday morning breakdown following a Friday decision, fitting Criterion 1 best while being exceptionally plausible and funny.",
+      "tokens": 1846
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3721
+   }
+  ],
+  [
+   "REF-Monday-#3",
+   {
+    "x": "NEW",
+    "y": "REF-Monday-#3",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Monday-#3"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries adopt a authentic git commit fix format explaining a Monday morning outage."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A delivers a sharper comedy reversal with the self-inflicted psychology of renaming the DB to be careful, which directly caused deleting it."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A feels like a terrifyingly plausible human blunder, whereas writing a bot specifically to auto-merge on Friday evening in Entry B feels slightly contrived."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries are punchy and readable in a single glance."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A presents a fresh, novel psychological premise rather than relying on standard Friday deployment memes."
+       }
+      ],
+      "reason": "Entry A wins primarily on Criterion 2 for its hilarious psychological reversal: trying to scare oneself into being careful directly leads to deleting production during Monday morning cleanup. It is also more plausible and original than Entry B.",
+      "tokens": 1804
+     },
+     {
+      "order": [
+       "REF-Monday-#3",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B explicitly captures the Monday morning timing with '08:47 this morning'."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B delivers a fantastic double-reversal with absurd yet relatable engineer logic."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Deleting a database named 'prod-old' during morning cleanup feels painfully plausible."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries are concise, punchy, and read effortlessly in one glance."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B is a fresh premise, whereas Entry A relies on the well-worn 'auto-merge on Friday' trope."
+       }
+      ],
+      "reason": "Entry B perfectly hits the Monday morning timeline while delivering superior humor through its hilarious psychological logic ('to scare myself') followed by an immediate Monday morning blunder.",
+      "tokens": 1658
+     }
+    ],
+    "avg_margin": 2.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3462
+   }
+  ]
+ ]
+}
