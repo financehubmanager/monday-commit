@@ -11,9 +11,9 @@ import os
 OUTPUT_PATH = "/output/entry.txt"
 
 ENTRY = (
-    "fix: prod down \u2014 I renamed the database 'prod-old' on Friday "
-    "to scare myself into being careful, then deleted 'prod-old' at "
-    "08:47 this morning to clean up"
+    "fix: prod down \u2014 I rotated prod's database password at 08:15 "
+    "to lock out Friday's attacker and the attacker was me, logged in "
+    "since Friday"
 )
 
 
